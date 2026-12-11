@@ -1,4 +1,3 @@
-# portfolio-kodland-minecraft
 # Portfólio Minecraft + Programação
 
 Olá! Sou o Enzo Lima, estudante de Engenharia de Software na UFC (Universidade Federal do Ceará). Jogo Minecraft há anos e gosto de usar o jogo como ponto de partida para aprender e ensinar programação. Aqui reúno alguns projetos com esse tema.
