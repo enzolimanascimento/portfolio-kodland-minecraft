@@ -1,11 +1,4 @@
 # Caça aos Creepers
-# Feito por Enzo Lima, com PyGame Zero
-#
-# Creepers aparecem pela tela e começam a piscar antes de explodir.
-# Clique neles antes que isso aconteça! Cada explosão tira um coração,
-# e quanto mais pontos você faz, mais rápido eles chegam.
-# Os creepers são desenhados com retângulos, então o jogo não precisa
-# de nenhuma imagem extra.
 
 import random
 import pgzrun
@@ -14,7 +7,7 @@ WIDTH = 800
 HEIGHT = 600
 TITLE = "Caça aos Creepers"
 
-TAMANHO = 64          # tamanho do creeper na tela
+TAMANHO = 64          # isso aqui é o tamanho do creeper na tela
 PIXEL = TAMANHO // 8  # o rosto do creeper é uma grade de 8x8, igual no jogo
 
 creepers = []
