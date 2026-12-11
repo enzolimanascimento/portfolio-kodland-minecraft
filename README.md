@@ -73,7 +73,7 @@ python cacada_creepers.py
 
 ### 3. Jogo de clique do Creeper (Scratch)
 
-Link: [Jogar no Scratch](COLE_AQUI_O_LINK_DO_SEU_PROJETO)
+Link: [Jogar no Scratch](https://scratch.mit.edu/projects/1438702942)
 
 Minha primeira versão do jogo do Creeper, feita no Scratch. O jogador clica no creeper para ganhar pontos. Foi a partir dela que criei a versão em PyGame Zero.
 
